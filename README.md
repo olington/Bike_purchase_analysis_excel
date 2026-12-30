@@ -4,7 +4,7 @@
 
 This project explores customer purchasing behaviour in the bicycle retail industry using Microsoft Excel.
 
-A publicly available bike purchase dataset obtained from GitHub was analysed to investigate how customer characteristics, including age, income, gender, commuting distance, occupation, education and family size, relate to bicycle purchasing decisions.
+A publicly available bike purchase dataset from GitHub was analysed to investigate how customer characteristics, including age, income, gender, travel distance, occupation, education and family size, relate to bicycle purchasing decisions.
 
 The project demonstrates an end-to-end data analytics workflow, covering data cleaning, data transformation, exploratory data analysis, customer segmentation and interactive dashboard development.
 
