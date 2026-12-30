@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project explores customer purchasing behaviour within the bicycle retail industry using Microsoft Excel.
+This project explores customer purchasing behaviour in the bicycle retail industry using Microsoft Excel.
 
 A publicly available bike purchase dataset obtained from GitHub was analysed to investigate how customer characteristics, including age, income, gender, commuting distance, occupation, education and family size, relate to bicycle purchasing decisions.
 
